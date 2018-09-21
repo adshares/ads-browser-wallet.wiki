@@ -28,6 +28,11 @@ Build distribution files
 gulp dist
 ```
 
+Plugin was built successfully using: 
+* Node.js v8.11.3
+* npm v6.2.0
+* gulp CLI v2.0.1, Local v4.0.0
+
 ## Packing extension using chrome
 
 Open `chrome://extensions/` and click **Pack Extension** button.
