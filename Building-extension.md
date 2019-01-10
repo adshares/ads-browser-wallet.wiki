@@ -22,6 +22,7 @@ Build distribution files
 ```
 npm run build
 ```
+Files will be saved in <code>ads-browser-wallet/build</code> directory.
 
 Plugin was built successfully using: 
 * Node.js v8.11.3
@@ -33,7 +34,7 @@ Open `chrome://extensions/` and click **Pack Extension** button.
 
 Alternatively use command line
 ```
-google-chrome --pack-extension=./dist/
+google-chrome --pack-extension=./build/
 ```
 As a result **dist.crx** file should be generated.
 
