@@ -3,8 +3,8 @@
 
 Download project
 ```
-git clone https://github.com/adshares/ads-beet.git
-cd ads-beet
+git clone https://github.com/adshares/ads-browser-wallet.git
+cd ads-browser-wallet
 ```
 
 Install Node.js and npm.
@@ -18,20 +18,14 @@ Install dependencies
 npm install
 ```
 
-Install gulp
-```
-npm install -g gulp-cli
-```
-
 Build distribution files
 ```
-gulp dist
+npm run build
 ```
 
 Plugin was built successfully using: 
 * Node.js v8.11.3
 * npm v6.2.0
-* gulp CLI v2.0.1, Local v4.0.0
 
 ## Packing extension using chrome
 
